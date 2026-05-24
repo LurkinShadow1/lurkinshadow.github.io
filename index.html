@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>SCI</title>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" />
+
+    <style>
+        .section-header {
+            margin-bottom: 2em;
+        }
+
+        .purpose-text {
+            color: #000;
+            line-height: 1.8em;
+        }
+
+        .box.highlight img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 1.5em;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .box.post {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            padding: 0;
+            text-align: left;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .box.post .image.featured {
+            display: block;
+            width: 100%;
+        }
+
+        .box.post .image.featured img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .featured-card img {
+            height: 320px;
+        }
+
+        .sub-card img {
+            height: 220px;
+        }
+
+        .box.post .inner {
+            padding: 2em;
+        }
+
+        .event-title {
+            margin-bottom: 0.3em;
+        }
+
+        .featured-title {
+            font-size: 1.75em;
+        }
+
+        .featured-text {
+            margin-bottom: 0.8em;
+        }
+
+        .event-date {
+            display: block;
+            font-size: 0.85em;
+            color: #888;
+            margin-top: 0.8em;
+        }
+
+        .event-date.featured {
+            margin-bottom: 1.5em;
+        }
+
+        .featured-badge {
+            float: right;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            letter-spacing: 1px;
+            color: #e44c65;
+            font-weight: bold;
+        }
+
+        .seat-count {
+            font-weight: bold;
+            color: #e44c65;
+            margin-bottom: 1em;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+
+<body class="is-preload">
+    <div id="page-wrapper">
+        <!-- ================= HEADER ================= -->
+        <header id="header">
+            <h1>
+                <a href="index.html" id="logo"> SCI <em>Discover Science</em> </a>
+            </h1>
+
+            <nav id="nav">
+                <ul>
+                    <li class="current"><a href="index.html">Home</a></li>
+                    <li><a href="committee.html">Committee</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- ================= BANNER ================= -->
+        <section id="banner">
+            <header>
+                <h2>
+                    SCI: Your Advanced Science Community
+                    <br />
+                    <em>Connecting and supporting high-achieving fictional Novis
+                        students.</em>
+                </h2>
+
+                <a href="#" class="button">Learn More</a>
+            </header>
+        </section>
+
+        <!-- ================= FEATURES ================= -->
+        <section class="wrapper style1">
+            <div class="container">
+                <div class="row gtr-200">
+                    <section class="col-4 col-12-narrower">
+                        <div class="box highlight">
+                            <img src="images/tile1.jpg" alt="Mentor and student collaborating and being provided guidance" />
+                            <h3>Academic Mentorship</h3>
+                            <p>
+                                Gain direct access to upper-year research students who provide
+                                guidance on coursework and laboratory techniques.
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="col-4 col-12-narrower">
+                        <div class="box highlight">
+                            <img src="images/tile2.jpg" alt="Industry Networking Event for Women" />
+                            <h3>Industry Networking</h3>
+                            <p>
+                                Connect straight with leading STEM professionals, research
+                                teams, and corporate partners through panel events.
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="col-4 col-12-narrower">
+                        <div class="box highlight">
+                            <img src="images/tile3.jpg"
+                                alt="LTB Staircase" />
+                            <h3>Resource Library</h3>
+                            <p>
+                                Unlock a student-curated archive containing comprehensive
+                                study frameworks and peer-reviewed lab report guides.
+                            </p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MISSION ================= -->
+        <section class="wrapper style2">
+            <div class="container">
+                <header class="major">
+                    <h2>Empowering the Next Generation of Thinkers</h2>
+
+                    <p>
+                        Providing a platform where curious minds collaborate and explore
+                        complex discoveries together.
+                    </p>
+                </header>
+            </div>
+        </section>
+
+        <!-- ================= EVENTS ================= -->
+        <section class="wrapper style1">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Upcoming Events</h2>
+                </header>
+                <div class="row">
+                    <section class="col-12">
+                        <div class="box post featured-card">
+                            <a href="#" class="image featured">
+                                <img src="images/pic01.jpg" alt="Students gathering at an orientation welcome stall" />
+                            </a>
+                            <div class="inner">
+                                <h3 class="event-title">
+                                    O-Week Meet and Greet
+                                </h3>
+                                <p class="featured-text">
+                                    Curious about a career in science? Come to our O-Week Stall!
+                                </p>
+                                <p class="seat-count">
+                                    Spots remaining:
+                                    <span id="seat-count">67</span>
+                                </p>
+                                <span class="event-date featured">
+                                    25/04/26
+                                    <span class="featured-badge"> Featured Event </span>
+                                </span>
+                                <button id="rsvp-btn" class="button">RSVP for Event</button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <div class="row gtr-200" style="margin-top: 2em">
+                    <section class="col-6 col-12-narrower">
+                        <div class="box post sub-card">
+                            <a href="#" class="image featured">
+                                <img src="images/pic02.jpg"
+                                    alt="Students studying together in a campus setting" />
+                            </a>
+                            <div class="inner">
+                                <h3 class="event-title">Study Sesh</h3>
+                                <p>Join your fellow peers in a night of serious studying!</p>
+                                <span class="event-date"> 12/04/26 </span>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="col-6 col-12-narrower">
+                        <div class="box post sub-card">
+                            <a href="#" class="image featured">
+                                <img src="images/pic03.jpg"
+                                    alt="An interactive visual science exhibition gallery space" />
+                            </a>
+                            <div class="inner">
+                                <h3 class="event-title">Science Gallery</h3>
+                                <p>Come dive with us into the wonders of science!</p>
+                                <span class="event-date"> 24/04/26 </span>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CALL TO ACTION ================= -->
+        <section id="cta" class="wrapper style3">
+            <div class="container">
+                <header>
+                    <h2>Are you ready for a journey in Science?</h2>
+
+                    <a href="#" class="button"> Join the SCI Community Today! </a>
+                </header>
+            </div>
+        </section>
+
+        <footer id="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-12-narrower">
+                        <h3>Our Purpose</h3>
+
+                        <p class="purpose-text">
+                            SCI is a student-run, fictional academic collective serving
+                            higher education learners in the natural sciences. We dedicate
+                            our platform to closing the gap between university coursework
+                            theory and industrial field application.
+                        </p>
+                    </div>
+
+                    <div class="col-6 col-12-narrower">
+                        <h3>Get In Touch</h3>
+                        <form id="contact-form">
+                            <div class="row gtr-50">
+                                <div class="col-6 col-12-mobilep">
+                                    <label for="name">Name</label>
+                                    <input type="text" name="name" id="name" placeholder="Name" />
+                                </div>
+
+                                <div class="col-6 col-12-mobilep">
+                                    <label for="email">Email</label>
+                                    <input type="email" name="email" id="email" placeholder="Email" />
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="message">Message</label>
+                                    <textarea name="message" id="message" placeholder="Message" rows="5"></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <ul class="actions">
+                                        <li>
+                                            <input type="button" id="submit-btn" class="button alt"
+                                                value="Send Message" />
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <ul class="icons">
+                <li>
+                    <a href="#" class="icon brands fa-instagram" aria-label="Instagram">
+                        <span class="label">Instagram</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="icon brands fa-facebook-f" aria-label="Facebook">
+                        <span class="label">Facebook</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="icon brands fa-github" aria-label="GitHub">
+                        <span class="label">GitHub</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="icon brands fa-linkedin-in" aria-label="LinkedIn">
+                        <span class="label">LinkedIn</span>
+                    </a>
+                </li>
+            </ul>
+        </footer>
+    </div>
+
+    <!-- ================= SCRIPTS ================= -->
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.dropotron.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        function showAlert(title, text, icon, color) {
+            Swal.fire({
+                title,
+                text,
+                icon,
+                confirmButtonColor: color,
+            });
+        }
+
+        const rsvpBtn = document.getElementById("rsvp-btn");
+        const seatCount = document.getElementById("seat-count");
+
+        rsvpBtn.onclick = () => {
+            seatCount.textContent--;
+
+            showAlert(
+                "Success!",
+                "Your seat has been reserved for our O-Week Meet and Greet!",
+                "success",
+                "#e44c65"
+            );s
+
+            rsvpBtn.textContent = "Registered!";
+            rsvpBtn.disabled = true;
+        };
+
+        document.getElementById("submit-btn").addEventListener("click", () => {
+            showAlert(
+                "Message Sent",
+                "Thank you for contacting the science panel. We will respond shortly.",
+                "info",
+                "#777",
+            );
+
+            document.getElementById("contact-form").reset();
+        });
+    </script>
+</body>
+
+</html>
